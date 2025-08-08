@@ -36,6 +36,8 @@ dependencies = [
     "oqd-core",
     "oqd-compiler-infrastructure",
     "dynamiqs>=0.3.1",
+    "dill"
+    "notebook"
 ]
 
 [project.optional-dependencies]
